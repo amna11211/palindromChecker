@@ -8,9 +8,9 @@ function check(){
     const reverse= reverseString(value);
 
     if(reverse === value){
-        alert(reverse+" is plaindrome of "+value);
+        alert(" plaindrome ");
     }else{
-        alert(reverse+" is not plaindrome of "+value);
+        alert(" Not a plaindrome ");
     }
 
     input.value= "";
